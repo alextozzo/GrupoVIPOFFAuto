@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo VIP de Ofertas</title>
+
+    <!-- =================================================================
+         PIXEL DO META (FACEBOOK / INSTAGRAM)
+         Substitui SEU_ID_DO_PIXEL pelo ID do teu conjunto de dados (2 vezes)
+    ================================================================== -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', 'SEU_ID_DO_PIXEL');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=SEU_ID_DO_PIXEL&ev=PageView&noscript=1"
+    /></noscript>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        html, body {
+            min-height: 100%;
+            background: radial-gradient(circle at top, #2a0a0d 0%, #0d0d0f 65%);
+            color: #ffffff;
+        }
+        .page {
+            width: 100%;
+            max-width: 520px;
+            min-height: 100dvh;
+            margin: 0 auto;
+            padding: 20px 18px 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .hero {
+            width: 100%;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 2px solid rgba(250, 204, 21, 0.55);
+            box-shadow: 0 18px 45px rgba(220, 38, 38, 0.32);
+            background: #1a090b;
+        }
+        .hero img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+        }
+        .content {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .badge {
+            align-self: center;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #111111;
+            background: linear-gradient(90deg, #facc15, #eab308);
+        }
+        h1 {
+            font-size: clamp(28px, 7vw, 38px);
+            line-height: 1.08;
+            font-weight: 900;
+        }
+        h1 span {
+            color: #facc15;
+        }
+        p {
+            font-size: clamp(16px, 4.3vw, 19px);
+            line-height: 1.45;
+            color: #e2e8f0;
+        }
+        .cta-area {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .btn-whatsapp {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            min-height: 64px;
+            padding: 18px 22px;
+            border-radius: 18px;
+            background: #25D366;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 900;
+            box-shadow: 0 10px 28px rgba(37, 211, 102, 0.42);
+            transition: transform 0.12s ease, background-color 0.12s ease;
+        }
+        .btn-whatsapp:active {
+            transform: scale(0.98);
+            background: #1ebe5d;
+        }
+        .note {
+            text-align: center;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <div class="hero" id="hero-box">
+            <img
+                id="foto-grupo"
+                src="./foto-grupo.jpg"
+                alt="Grupo VIP de Ofertas"
+                onerror="tentarProximaImagem(this)"
+            >
+        </div>
+
+        <section class="content">
+            <span class="badge">Acesso Imediato</span>
+            <h1>Grupo <span>VIP</span> de Ofertas</h1>
+            <p>Receba diariamente oportunidades exclusivas, condições especiais e ofertas selecionadas direto no WhatsApp.</p>
+        </section>
+
+        <div class="cta-area">
+            <a href="https://chat.whatsapp.com/FbKHYDWpIdiBHUINsAXznO"
+               id="btn-entrar"
+               class="btn-whatsapp"
+               onclick="registrarClique(event)">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                </svg>
+                Entrar no grupo
+            </a>
+            <div class="note">Entrada gratuita • Sem spam</div>
+        </div>
+    </main>
+
+    <script>
+        const candidatosImagem = [
+            './foto-grupo.jpeg',
+            './foto-grupo.png',
+            './foto-grupo.webp',
+            './foto-grupo.jpg.jpeg',
+            'foto-grupo.jpg'
+        ];
+        let indiceImagem = 0;
+
+        function tentarProximaImagem(img) {
+            if (indiceImagem < candidatosImagem.length) {
+                img.src = candidatosImagem[indiceImagem++];
+            } else {
+                document.getElementById('hero-box').style.display = 'none';
+            }
+        }
+
+        function registrarClique(event) {
+            event.preventDefault();
+            var urlDestino = document.getElementById('btn-entrar').href;
+
+            if (typeof fbq === 'function') {
+                fbq('track', 'Lead', {
+                    content_name: 'Clique Botao WhatsApp'
+                });
+            }
+
+            setTimeout(function() {
+                window.location.href = urlDestino;
+            }, 250);
+        }
+    </script>
+</body>
+</html>
