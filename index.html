@@ -50,6 +50,12 @@ src="https://www.facebook.com/tr?id=1635208611694031&ev=PageView&noscript=1"/></
   .box h3 { font-size:17px; margin:10px 0 8px; letter-spacing:.4px; }
   .box p { font-size:15px; color:#c9c9c9; line-height:1.4; }
   .foot { text-align:center; color:#8a7f7f; font-size:14px; margin-top:26px; }
+  .sticky { position:fixed; left:0; right:0; bottom:0; padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg, rgba(10,0,0,0), rgba(10,0,0,.92) 35%); z-index:50; }
+  .sticky a { display:block; max-width:488px; margin:0 auto; background:linear-gradient(180deg,#2ee66b,#12b84a);
+    color:#fff; font-size:22px; font-weight:900; text-align:center; text-decoration:none;
+    padding:18px 10px; border-radius:18px; box-shadow:0 8px 26px rgba(18,184,74,.5); animation:pulse 1.6s infinite; }
+  body { padding-bottom:96px; }
 </style>
 </head>
 <body>
@@ -64,7 +70,7 @@ src="https://www.facebook.com/tr?id=1635208611694031&ev=PageView&noscript=1"/></
       <div class="bar"><div class="bar-fill" id="fill"></div></div>
       <div class="pct" id="pct">0%</div>
     </div>
-    <a class="cta" id="btn" href="https://chat.whatsapp.com/FbKHYDWpIdiBHUINsAXznO" onclick="fbq('track','Lead');">ENTRAR NO GRUPO AGORA</a>
+    <a class="cta" id="btn" href="LINK_DO_GRUPO_WHATSAPP" onclick="fbq('track','Lead');">ENTRAR NO GRUPO AGORA</a>
     <div class="free">Entrada gratuita • Sem spam • Ofertas todos os dias</div>
     <div class="grid">
       <div class="box"><div class="ico">🔥</div><h3>PROMOÇÕES DIÁRIAS</h3><p>Alerta no grupo assim que a oferta aparece.</p></div>
@@ -75,6 +81,7 @@ src="https://www.facebook.com/tr?id=1635208611694031&ev=PageView&noscript=1"/></
   </div>
   <div class="foot">Achados VIP AUTO • Ofertas automotivas todos os dias</div>
 </div>
+<div class="sticky"><a href="LINK_DO_GRUPO_WHATSAPP" onclick="fbq('track','Lead');">ENTRAR NO GRUPO AGORA</a></div>
 <div id="timer" style="text-align:center;color:#ffd23b;font-weight:800;font-size:19px;margin-top:16px;"></div>
 <script>
   var vagas = 17, total = 100;
